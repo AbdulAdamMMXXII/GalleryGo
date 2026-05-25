@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Main landing dashboard screen -->
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <!-- Interactive venue and location map screen -->
+    <item
+        android:id="@+id/navigation_map"
+        android:icon="@drawable/ic_map"
+        android:title="Map" />
+    <!-- Upcoming exhibitions and scheduled events listing -->
+    <item
+        android:id="@+id/navigation_events"
+        android:icon="@drawable/ic_event"
+        android:title="Events" />
+    <!-- Bookmarked artwork entries and user favorites -->
+    <item
+        android:id="@+id/navigation_saved"
+        android:icon="@drawable/ic_bookmark_star"
+        android:title="Saved" />
+    <!-- User account configuration and settings panel -->
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_account_circle"
+        android:title="Profile" />
+</menu>

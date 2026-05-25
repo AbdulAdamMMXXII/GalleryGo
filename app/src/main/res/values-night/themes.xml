@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.GalleryGo" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize the dark theme here. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/background_light</item>
+
+        <item name="colorSecondary">@color/accent_purple</item>
+        <item name="colorOnSecondary">@color/background_light</item>
+
+        <!-- Match status bar to dark background -->
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:windowBackground">@color/background_light</item>
+
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Dark status bar icons in dark mode -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

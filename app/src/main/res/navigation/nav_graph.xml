@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.gallerygo.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_search"
+            app:destination="@id/navigation_search" />
+        <action
+            android:id="@+id/action_home_to_venueDetail"
+            app:destination="@id/navigation_venue_detail" />
+        <action
+            android:id="@+id/action_home_to_map"
+            app:destination="@id/navigation_map" />
+        <action
+            android:id="@+id/action_home_to_events"
+            app:destination="@id/navigation_events" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_map"
+        android:name="com.example.gallerygo.ui.map.MapFragment"
+        android:label="Map"
+        tools:layout="@layout/fragment_map" />
+
+    <fragment
+        android:id="@+id/navigation_events"
+        android:name="com.example.gallerygo.ui.events.EventsFragment"
+        android:label="Events"
+        tools:layout="@layout/fragment_events">
+        <action
+            android:id="@+id/action_events_to_venueDetail"
+            app:destination="@id/navigation_venue_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_saved"
+        android:name="com.example.gallerygo.ui.saved.SavedFragment"
+        android:label="Saved"
+        tools:layout="@layout/fragment_saved">
+        <action
+            android:id="@+id/action_navigation_saved_to_navigation_venue_detail"
+            app:destination="@id/navigation_venue_detail" />
+        <action
+            android:id="@+id/action_navigation_saved_to_navigation_artwork_detail"
+            app:destination="@id/navigation_artwork_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.gallerygo.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/navigation_login" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_login"
+        android:name="com.example.gallerygo.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_signup"
+            app:destination="@id/navigation_signup" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_signup"
+        android:name="com.example.gallerygo.ui.auth.SignupFragment"
+        android:label="Sign Up"
+        tools:layout="@layout/fragment_signup" />
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.example.gallerygo.ui.search.SearchFragment"
+        android:label="Search"
+        tools:layout="@layout/fragment_search">
+        <action
+            android:id="@+id/action_search_to_venueDetail"
+            app:destination="@id/navigation_venue_detail" />
+        <action
+            android:id="@+id/action_search_to_artworkDetail"
+            app:destination="@id/navigation_artwork_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_venue_detail"
+        android:name="com.example.gallerygo.ui.venue.VenueDetailFragment"
+        android:label="Venue Detail"
+        tools:layout="@layout/fragment_venue_detail">
+        <argument
+            android:name="venueId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_venueDetail_to_artworkDetail"
+            app:destination="@id/navigation_artwork_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_artwork_detail"
+        android:name="com.example.gallerygo.ui.artwork.ArtworkDetailFragment"
+        android:label="Artwork Detail"
+        tools:layout="@layout/fragment_artwork_detail">
+        <argument
+            android:name="artworkId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_artworkDetail_to_audioGuide"
+            app:destination="@id/navigation_audio_guide" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_audio_guide"
+        android:name="com.example.gallerygo.ui.audio.AudioGuideFragment"
+        android:label="Audio Guide"
+        tools:layout="@layout/fragment_audio_guide">
+        <argument
+            android:name="artworkId"
+            app:argType="string" />
+    </fragment>
+
+</navigation>
